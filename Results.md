@@ -1,0 +1,10 @@
+# 診断結果
+    '{userName}のいいところはAです。{userName}',
+    '{userName}のいいところはBです。',
+    '{userName}のいいところはCです。',
+    '{userName}のいいところはDです。',
+    '{userName}のいいところはEです。',
+    '{userName}のいいところはFです。',
+    '{userName}のいいところはGです。',
+    '{userName}のいいところはHです。',
+    '{userName}のいいところは優しさです。',
